@@ -221,9 +221,9 @@ attributable. Disha tracks whether you ran them and whether outcomes changed.
 Built for restaurant margins.
 
 **Subheadline:**
-Our first pilot identified over €200,000 in structural losses accumulated over five years at a
-restaurant with a 4.6-star Google rating — visible in public data the whole time, missed by
-their POS, their accountant, and their owner. The Growth plan costs €129 a month.
+Our first pilot traced the structural causes behind the €200,000 in losses a restaurant had
+accumulated over five years — at a place with a 4.6-star Google rating. The signs were in public
+data the whole time, missed by its POS, its accountant, and its owner. The Growth plan costs €129 a month.
 
 ---
 
@@ -280,8 +280,7 @@ We're running a pilot with Luxembourg restaurants. If you'd like an intelligence
 your restaurant, reach out directly. No form, no wait.
 
 **Contact options:**
-- Phone: +352 691 189 912
-- Email: sameerbh08@gmail.com
+- Email: hello@disha-analytics.com
 
 **Footer note:** Typically respond within 24 hours.
 
@@ -297,7 +296,7 @@ Nav links: How it works | What you get | Pricing | Contact | For Institutions
 
 Bottom row:
 (c) 2026 Disha Analytics · Luxembourg · All rights reserved
-Built by Sameer Bhalerao | Contact
+Contact
 
 ---
 

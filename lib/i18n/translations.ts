@@ -142,7 +142,7 @@ export const en = {
     label: 'What the pilot found',
     headline: 'What full intelligence actually surfaces.',
     body:
-      'Our first pilot used public data as the entry point and actual business data for validation. The market scan flagged pricing anomalies and review patterns. The full intelligence run — with POS and cost data — validated them against real margin figures and identified over €200,000 in structural losses accumulated over five years at a restaurant with a 4.6-star Google rating. None of it was visible in the POS alone. None of it was visible in the reviews alone. The finding required both layers, connected.',
+      'Our first pilot used public data as the entry point and actual business data for validation. The market scan flagged pricing anomalies and review patterns. The full intelligence run — with POS and cost data — validated them against real margin figures and traced the structural causes behind the €200,000 in losses the restaurant had accumulated over five years, at a place with a 4.6-star Google rating. None of it was visible in the POS alone. None of it was visible in the reviews alone. The finding required both layers, connected.',
   },
   pricing: {
     label: 'Pricing',
@@ -239,7 +239,6 @@ export const en = {
     contact: 'Contact',
     partnerships: 'Partnerships',
     copyright: 'Disha Analytics · Luxembourg · All rights reserved',
-    builtBy: 'Built by Sameer Bhalerao',
   },
   institutions: {
     label: 'For institutions',
@@ -387,7 +386,7 @@ export const fr: T = {
     label: 'Ce que le pilote a trouvé',
     headline: 'Ce que l\'intelligence complète révèle vraiment.',
     body:
-      'Notre premier pilote a utilisé les données publiques comme point d\'entrée et les données réelles pour la validation. Le scan de marché a signalé des anomalies de prix et des patterns d\'avis. Le run d\'intelligence complète — avec données de caisse et de coûts — les a validés contre de vraies données de marges et a identifié plus de €200 000 de pertes structurelles accumulées sur cinq ans dans un restaurant avec une note Google de 4,6 étoiles. Rien n\'était visible dans la caisse seule. Rien n\'était visible dans les avis seuls. Le constat a nécessité les deux couches, connectées.',
+      'Notre premier pilote a utilisé les données publiques comme point d\'entrée et les données réelles pour la validation. Le scan de marché a signalé des anomalies de prix et des patterns d\'avis. Le run d\'intelligence complète — avec données de caisse et de coûts — les a validés contre de vraies données de marges et a retracé les causes structurelles derrière les €200 000 de pertes que le restaurant avait accumulées sur cinq ans, dans un établissement avec une note Google de 4,6 étoiles. Rien n\'était visible dans la caisse seule. Rien n\'était visible dans les avis seuls. Le constat a nécessité les deux couches, connectées.',
   },
   pricing: {
     label: 'Tarifs',
@@ -479,7 +478,6 @@ export const fr: T = {
     contact: 'Contact',
     partnerships: 'Partenariats',
     copyright: 'Disha Analytics · Luxembourg · Tous droits réservés',
-    builtBy: 'Créé par Sameer Bhalerao',
   },
   institutions: {
     label: 'Pour les institutions',
@@ -621,7 +619,7 @@ export const de: T = {
     label: 'Was das Pilotprojekt fand',
     headline: 'Was vollständige Intelligence wirklich zeigt.',
     body:
-      'Unser erstes Pilotprojekt nutzte öffentliche Daten als Einstiegspunkt und reale Geschäftsdaten zur Validierung. Der Marktscan signalisierte Preisanomalien und Bewertungsmuster. Der vollständige Intelligence-Run — mit Kassen- und Kostendaten — validierte sie gegen reale Margenzahlen und identifizierte über €200.000 an strukturellen Verlusten über fünf Jahre in einem Restaurant mit einer 4,6-Sterne-Google-Bewertung. Nichts war in der Kasse allein sichtbar. Nichts war in den Bewertungen allein sichtbar. Der Befund erforderte beide Ebenen, verbunden.',
+      'Unser erstes Pilotprojekt nutzte öffentliche Daten als Einstiegspunkt und reale Geschäftsdaten zur Validierung. Der Marktscan signalisierte Preisanomalien und Bewertungsmuster. Der vollständige Intelligence-Run — mit Kassen- und Kostendaten — validierte sie gegen reale Margenzahlen und deckte die strukturellen Ursachen hinter den €200.000 an Verlusten auf, die das Restaurant über fünf Jahre angehäuft hatte, in einem Betrieb mit einer 4,6-Sterne-Google-Bewertung. Nichts war in der Kasse allein sichtbar. Nichts war in den Bewertungen allein sichtbar. Der Befund erforderte beide Ebenen, verbunden.',
   },
   pricing: {
     label: 'Preise',
@@ -711,7 +709,6 @@ export const de: T = {
     contact: 'Kontakt',
     partnerships: 'Partnerschaften',
     copyright: 'Disha Analytics · Luxembourg · Alle Rechte vorbehalten',
-    builtBy: 'Erstellt von Sameer Bhalerao',
   },
   institutions: {
     label: 'Für Institutionen',
@@ -849,7 +846,7 @@ export const lb: T = {
     label: 'Wat de Pilot fonnt huet',
     headline: 'Wat vollstänneg Intelligence wierklech weist.',
     body:
-      'Eise erste Pilot huet ëffentlech Donnéeën als Startpunkt an reell Geschäftsdonnéeën fir Validéierung benotzt. De Marktscan huet Präisanomalien a Bewäertungsmuster signaliséiert. De vollstännege Intelligence-Run — mat Kassen- a Käschtedonnéeën — huet se géint reell Margezuelen validéiert an iwwer €200.000 u strukturellen Verléschter déi sech iwwer fënnef Joer an engem Restaurant mat enger 4,6-Stären Google-Bewäertung ugesammelt haten identifizéiert. Näischt war an der Kass eleng siichtbar. Näischt war an de Bewäertunge eleng siichtbar. Den Befond huet béid Schichten, verbonnen, gebraucht.',
+      'Eise erste Pilot huet ëffentlech Donnéeën als Startpunkt an reell Geschäftsdonnéeën fir Validéierung benotzt. De Marktscan huet Präisanomalien a Bewäertungsmuster signaliséiert. De vollstännege Intelligence-Run — mat Kassen- a Käschtedonnéeën — huet se géint reell Margezuelen validéiert an d\'strukturell Ursaachen hannert den €200.000 u Verléschter opgedeckt, déi de Restaurant iwwer fënnef Joer ugesammelt hat, an engem Betrib mat enger 4,6-Stären Google-Bewäertung. Näischt war an der Kass eleng siichtbar. Näischt war an de Bewäertunge eleng siichtbar. Den Befond huet béid Schichten, verbonnen, gebraucht.',
   },
   pricing: {
     label: 'Präisser',
@@ -939,7 +936,6 @@ export const lb: T = {
     contact: 'Kontakt',
     partnerships: 'Partnerschafte',
     copyright: 'Disha Analytics · Lëtzebuerg · All Rechter reservéiert',
-    builtBy: 'Gebaut vum Sameer Bhalerao',
   },
   institutions: {
     label: 'Fir Institutiounen',

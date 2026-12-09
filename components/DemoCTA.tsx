@@ -1,5 +1,5 @@
 'use client'
-import { Phone, Mail } from 'lucide-react'
+import { Mail } from 'lucide-react'
 import { useLanguage } from '@/lib/LanguageContext'
 
 export default function DemoCTA() {
@@ -18,24 +18,9 @@ export default function DemoCTA() {
           {t.contact.body}
         </p>
 
-        <div className="grid sm:grid-cols-2 gap-5 max-w-sm mx-auto sm:max-w-md">
+        <div className="grid gap-5 max-w-sm mx-auto">
           <a
-            href="tel:+352691189912"
-            className="flex flex-col items-center gap-4 p-8 rounded-2xl border border-slate-200 hover:border-accent/40 hover:bg-blue-50/50 transition-all group"
-          >
-            <div className="w-11 h-11 rounded-xl bg-slate-100 group-hover:bg-blue-100 flex items-center justify-center transition-colors">
-              <Phone size={18} strokeWidth={1.5} className="text-accent" />
-            </div>
-            <div>
-              <div className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-1">
-                {t.contact.callLabel}
-              </div>
-              <div className="text-base font-semibold text-slate-900">+352 691 189 912</div>
-            </div>
-          </a>
-
-          <a
-            href="mailto:sameerbh08@gmail.com"
+            href="mailto:hello@disha-analytics.com"
             className="flex flex-col items-center gap-4 p-8 rounded-2xl border border-slate-200 hover:border-accent/40 hover:bg-blue-50/50 transition-all group"
           >
             <div className="w-11 h-11 rounded-xl bg-slate-100 group-hover:bg-blue-100 flex items-center justify-center transition-colors">
@@ -45,7 +30,7 @@ export default function DemoCTA() {
               <div className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-1">
                 {t.contact.emailLabel}
               </div>
-              <div className="text-base font-semibold text-slate-900">sameerbh08@gmail.com</div>
+              <div className="text-base font-semibold text-slate-900">hello@disha-analytics.com</div>
             </div>
           </a>
         </div>

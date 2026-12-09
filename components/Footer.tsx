@@ -30,15 +30,7 @@ export default function Footer() {
           </div>
           <div className="flex gap-4">
             <a
-              href="https://sameerbhalerao.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-slate-400 transition-colors"
-            >
-              {t.footer.builtBy}
-            </a>
-            <a
-              href="mailto:sameerbh08@gmail.com"
+              href="mailto:hello@disha-analytics.com"
               className="hover:text-slate-400 transition-colors"
             >
               {t.contact.label}

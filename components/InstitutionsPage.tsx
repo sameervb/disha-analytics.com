@@ -89,13 +89,13 @@ export default function InstitutionsPage() {
           {/* CTA */}
           <div className="text-center">
             <a
-              href="mailto:sameerbh08@gmail.com"
+              href="mailto:hello@disha-analytics.com"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-slate-900 font-semibold text-base hover:bg-slate-100 transition-colors"
             >
               <Mail size={16} />
               {t.institutions.ctaLabel}
             </a>
-            <p className="mt-4 text-xs text-slate-600">sameerbh08@gmail.com · +352 691 189 912</p>
+            <p className="mt-4 text-xs text-slate-600">hello@disha-analytics.com</p>
           </div>
         </div>
       </main>

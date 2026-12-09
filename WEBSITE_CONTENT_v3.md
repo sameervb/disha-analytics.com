@@ -229,7 +229,7 @@ as estimates.
 
 Full Intelligence: Estimates replaced by validated findings against your actual numbers. Margin
 erosion traced to specific causes rather than hypothesised. Every financial claim shows its source,
-its assumption, and its confidence level. This is what the €200,000 finding was built on.
+its assumption, and its confidence level. This is how the causes behind the €200,000 loss were traced.
 
 ---
 
@@ -347,10 +347,10 @@ pay under €1,500 out of pocket.
 **Body:**
 Our first pilot used public data as the entry point and actual business data for validation.
 The market scan flagged pricing anomalies and review patterns. The full intelligence run —
-with POS and cost data — validated them against real margin figures and identified over €200,000
-in structural losses accumulated over five years at a restaurant with a 4.6-star Google rating.
-None of it was visible in the POS alone. None of it was visible in the reviews alone. The finding
-required both layers, connected.
+with POS and cost data — validated them against real margin figures and traced the structural causes
+behind the €200,000 in losses the restaurant had accumulated over five years, at a place with a
+4.6-star Google rating. None of it was visible in the POS alone. None of it was visible in the
+reviews alone. The finding required both layers, connected.
 
 ---
 
@@ -362,8 +362,7 @@ required both layers, connected.
 **Headline:** Start with a conversation.
 **Body:** We're running a pilot with Luxembourg restaurants. If you'd like an intelligence report
 run on your restaurant, reach out directly. No form, no wait.
-- Phone: +352 691 189 912
-- Email: sameerbh08@gmail.com
+- Email: hello@disha-analytics.com
 **Footer note:** Typically respond within 24 hours.
 
 ---
@@ -374,7 +373,7 @@ run on your restaurant, reach out directly. No form, no wait.
 Logo | Restaurant Intelligence · Luxembourg
 Nav links: How it works | What you get | Pricing | Contact | Partnerships
 © 2026 Disha Analytics · Luxembourg · All rights reserved
-Built by Sameer Bhalerao | Contact
+Contact
 
 ---
 

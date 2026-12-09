@@ -6,6 +6,11 @@ export const metadata: Metadata = {
   title: "Disha: Restaurant Intelligence for Independent Operators",
   description:
     "Disha scans 8 public data sources and runs 6 AI agents to produce a ranked action plan for your restaurant — competitive position, pricing gaps, review signals, and financial hypotheses. In under 5 minutes.",
+  icons: {
+    icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
+  },
+  manifest: "/manifest.json",
   openGraph: {
     title: "Disha: Restaurant Intelligence for Independent Operators",
     description:

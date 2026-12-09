@@ -34,7 +34,7 @@ export default function PilotFinding() {
           <div className="relative mt-8 pt-8 border-t border-slate-800 flex flex-col sm:flex-row gap-6 sm:items-center">
             <div>
               <div className="text-4xl font-bold text-white tabular-nums">€200,000+</div>
-              <div className="text-sm text-slate-500 mt-1">in structural losses identified</div>
+              <div className="text-sm text-slate-500 mt-1">in owner-reported losses, traced to structural causes</div>
             </div>
             <div className="h-px sm:h-12 sm:w-px bg-slate-800" />
             <div>
@@ -44,7 +44,7 @@ export default function PilotFinding() {
             <div className="h-px sm:h-12 sm:w-px bg-slate-800" />
             <div>
               <div className="text-4xl font-bold text-white tabular-nums">5 yrs</div>
-              <div className="text-sm text-slate-500 mt-1">of accumulation before detection</div>
+              <div className="text-sm text-slate-500 mt-1">of accumulation before the causes were connected</div>
             </div>
           </div>
         </div>
